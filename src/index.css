@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Nautical-inspired brand colors */
+    --navy-blue: 215 85% 25%;
+    --navy-light: 215 75% 35%;
+    --boat-brown: 25 35% 45%;
+    --boat-brown-light: 25 45% 60%;
+    --grey-light: 210 15% 90%;
+    --grey-medium: 210 10% 65%;
+    --grey-dark: 210 20% 35%;
+    --footer-bg: 207 42% 15%;
+    
+    --background: 0 0% 100%;
+    --foreground: 215 85% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 85% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 85% 20%;
+
+    --primary: 215 85% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 35% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 15% 90%;
+    --muted-foreground: 210 20% 40%;
+
+    --accent: 215 75% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 15% 85%;
+    --input: 210 15% 85%;
+    --ring: 215 85% 25%;
+
+    --radius: 0.5rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(215 85% 25% / 0.8), hsl(207 42% 15% / 0.9));
+    --gradient-accent: linear-gradient(135deg, hsl(215 85% 25%), hsl(215 75% 35%));
+    
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(215 85% 25% / 0.2);
+    --shadow-soft: 0 4px 12px hsl(215 85% 25% / 0.08);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 85% 12%;
+    --foreground: 0 0% 98%;
+
+    --card: 215 75% 18%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 215 75% 18%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 215 75% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 35% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 60% 25%;
+    --muted-foreground: 210 15% 70%;
+
+    --accent: 215 75% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 215 60% 25%;
+    --input: 215 60% 25%;
+    --ring: 215 75% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
